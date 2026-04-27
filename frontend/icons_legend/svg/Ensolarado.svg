@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" aria-label="Ensolarado">
+  <defs>
+    <radialGradient id="sunCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7A8"/>
+      <stop offset="60%" stop-color="#FFD84D"/>
+      <stop offset="100%" stop-color="#F5A300"/>
+    </radialGradient>
+    <linearGradient id="sunRay" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE680"/>
+      <stop offset="100%" stop-color="#F6A600"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <g transform="translate(128 128)" filter="url(#glow)">
+      <g stroke="url(#sunRay)" stroke-linecap="round" stroke-width="16">
+        <line x1="0" y1="-98" x2="0" y2="-72"/>
+        <line x1="0" y1="72" x2="0" y2="98"/>
+        <line x1="-98" y1="0" x2="-72" y2="0"/>
+        <line x1="72" y1="0" x2="98" y2="0"/>
+        <line x1="-69" y1="-69" x2="-51" y2="-51"/>
+        <line x1="51" y1="51" x2="69" y2="69"/>
+        <line x1="-69" y1="69" x2="-51" y2="51"/>
+        <line x1="51" y1="-51" x2="69" y2="-69"/>
+      </g>
+      <circle r="54" fill="url(#sunCore)" stroke="#F09A00" stroke-width="8"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,35 @@
+
+
+
+
+
+Tmin < tmax
+Tmin e tmax 2 digitos
+Chuva 3 digitos
+Tmax deve ser sempre maior que Tmin.
+Tmin com N
+Icone Geada, somente madrugada e manhã
+
+^-ok
+
+
+15/04/26
+Re criar primeira página, A mesma deve ter todas as capitais com checkbox,botão "Selecionar" = OK
+Aí vai para página com as capitais carregadas = OK
+Chuva Negativa não pode aceitar = OK
+Campo de Chuva não pode estar zerado se haver icone de chuva. = OK
+Mudar nome do icone "Céu Claro" para "Enluarado", inclusive qndo passa o mouse aparece o nome = OK
+
+André me passou uma orientação aqui, ao invés de finalDate usar endDate = OK
+
+Ajustar hora UTC de cada Cidade = OK
+
+
+16/04/26
+Bucket que deve ser solicitado ao Bruno:  SOLICITADO
+-ct-ai-dataset
+
+Gustavo solicitou criar uma visão de 6 dias de previsão para Rio e SP, além do que ja existe hj
+
+17/04/26
+Solicitado acesso ou chave de para acessar o bucket

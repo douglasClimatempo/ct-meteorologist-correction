@@ -1,0 +1,28 @@
+services:
+  backend:
+    env_file:
+      - .env
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      APP_ENV: development
+      CORS_ORIGINS: http://localhost:3000,http://localhost:3001
+      AUDIT_LOG_ENABLED: "true"
+      AUDIT_LOG_PATH: /app/data/audit-log.jsonl
+      CLIMATEMPO_API_KEY: ${CLIMATEMPO_API_KEY:-}
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/data:/app/data
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    environment:
+      NEXT_PUBLIC_API_BASE_URL: http://localhost:8000
+    depends_on:
+      - backend
+    ports:
+      - "3000:3000"

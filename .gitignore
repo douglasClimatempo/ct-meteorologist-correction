@@ -1,0 +1,32 @@
+# Local environment
+.env
+!.env.example
+
+# Windows alternate data streams
+*:Zone.Identifier
+
+# Next.js / Node
+.next/
+node_modules/
+out/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.py[cod]
+
+# Generated backend data
+backend/data/*.jsonl
+backend/data/exports/*.json

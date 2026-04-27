@@ -1,0 +1,132 @@
+{
+  "Maceio - Alagoas": {
+    "latitude": -9.666,
+    "longitude": -35.735,
+    "utc": -3
+  },
+  "Manaus - Amazonas": {
+    "latitude": -3.102,
+    "longitude": -60.025,
+    "utc": -4
+  },
+  "Macapa - Amapa": {
+    "latitude": 0.0,
+    "longitude": -51.066,
+    "utc": -3
+  },
+  "Salvador - Bahia": {
+    "latitude": -12.971,
+    "longitude": -38.511,
+    "utc": 3
+  },
+  "Fortaleza - Ceara": {
+    "latitude": -3.717,
+    "longitude": -38.543,
+    "utc": -3
+  },
+  "Brasilia - Distrito Federal": {
+    "latitude": -15.78,
+    "longitude": -47.93,
+    "utc": -3
+  },
+  "Vitoria - Espirito Santo": {
+    "latitude": -20.319,
+    "longitude": -40.338,
+    "utc": -3
+  },
+  "Goiania - Goias": {
+    "latitude": -16.679,
+    "longitude": -49.254,
+    "utc": -3
+  },
+  "Sao Luis - Maranhao": {
+    "latitude": -2.53,
+    "longitude": -44.2,
+    "utc": -3
+  },
+  "Belo Horizonte - Minas Gerais": {
+    "latitude": -19.921,
+    "longitude": -43.938,
+    "utc": -3
+  },
+  "Campo Grande - Mato Grosso do Sul": {
+    "latitude": -20.443,
+    "longitude": -54.646,
+    "utc": -4
+  },
+  "Cuiaba - Mato Grosso": {
+    "latitude": -15.596,
+    "longitude": -56.097,
+    "utc": -4
+  },
+  "Belem - Para": {
+    "latitude": -1.456,
+    "longitude": -48.504,
+    "utc": -3
+  },
+  "Joao Pessoa - Paraiba": {
+    "latitude": -7.115,
+    "longitude": -34.863,
+    "utc": -3
+  },
+  "Recife - Pernambuco": {
+    "latitude": -8.054,
+    "longitude": -34.9,
+    "utc": -3
+  },
+  "Teresina - Piaui": {
+    "latitude": -5.089,
+    "longitude": -42.802,
+    "utc": -3
+  },
+  "Curitiba - Parana": {
+    "latitude": -25.428,
+    "longitude": -49.273,
+    "utc": -3
+  },
+  "Rio de Janeiro - Rio de Janeiro": {
+    "latitude": -22.903,
+    "longitude": -43.208,
+    "utc": -3
+  },
+  "Natal - Rio Grande do Norte": {
+    "latitude": -5.795,
+    "longitude": -35.209,
+    "utc": -3
+  },
+  "Porto Velho - Rondonia": {
+    "latitude": -8.762,
+    "longitude": -63.904,
+    "utc": -4
+  },
+  "Boa Vista - Roraima": {
+    "latitude": 2.82,
+    "longitude": -60.75,
+    "utc": -4
+  },
+  "Porto Alegre - Rio Grande do Sul": {
+    "latitude": -30.033,
+    "longitude": -51.23,
+    "utc": -3
+  },
+  "Florianopolis - Santa Catarina": {
+    "latitude": -27.597,
+    "longitude": -48.5,
+    "utc": -3
+  },
+  "Aracaju - Sergipe": {
+    "latitude": -10.911,
+    "longitude": -37.072,
+    "utc": -3
+  },
+  "Sao Paulo - Sao Paulo": {
+    "latitude": -23.548,
+    "longitude": -46.636,
+    "utc": -3
+  },
+  "Palmas - Tocantins": {
+    "latitude": -10.213,
+    "longitude": -48.36,
+    "utc": -3
+  }
+}

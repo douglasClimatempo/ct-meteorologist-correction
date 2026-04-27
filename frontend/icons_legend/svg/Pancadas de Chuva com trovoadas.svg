@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" aria-label="Pancadas de Chuva com trovoadas">
+  <defs>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8B0"/>
+      <stop offset="60%" stop-color="#FFD858"/>
+      <stop offset="100%" stop-color="#F3A100"/>
+    </radialGradient>
+    <linearGradient id="cloud" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D8F0FF"/>
+      <stop offset="52%" stop-color="#6EAEDA"/>
+      <stop offset="100%" stop-color="#365D88"/>
+    </linearGradient>
+    <linearGradient id="rain" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A0EDFF"/>
+      <stop offset="100%" stop-color="#3187CD"/>
+    </linearGradient>
+    <linearGradient id="bolt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFF69A"/>
+      <stop offset="100%" stop-color="#F5B300"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <circle cx="176" cy="78" r="28" fill="url(#sun)" stroke="#ED9B00" stroke-width="5"/>
+    <g transform="translate(32 82)">
+      <path d="M150 98c23 0 42-16 42-36 0-19-14-34-32-36-4-27-29-47-60-47-27 0-50 15-61 37C19 19 4 35 4 55c0 24 19 43 45 43h101Z"
+        fill="url(#cloud)" stroke="#3F648C" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M36 112c8 12 7 24-3 38-11-11-12-23-3-38 2-2 4-2 6 0Zm116 6c8 12 7 24-3 38-11-11-12-23-3-38 2-2 4-2 6 0Z"
+        fill="url(#rain)"/>
+      <path d="M98 106h26l-16 28h22l-42 52 12-34H82l16-46Z"
+        fill="url(#bolt)" stroke="#D38D00" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

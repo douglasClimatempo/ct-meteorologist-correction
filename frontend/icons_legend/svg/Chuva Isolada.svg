@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" aria-label="Chuva Isolada">
+  <defs>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8B3"/>
+      <stop offset="60%" stop-color="#FFD85A"/>
+      <stop offset="100%" stop-color="#F3A000"/>
+    </radialGradient>
+    <linearGradient id="ray" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE582"/>
+      <stop offset="100%" stop-color="#F3A400"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D6F2FF"/>
+      <stop offset="55%" stop-color="#86C7EE"/>
+      <stop offset="100%" stop-color="#4E91C8"/>
+    </linearGradient>
+    <linearGradient id="rain" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8FE8FF"/>
+      <stop offset="100%" stop-color="#2F8DD1"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <g transform="translate(168 80)">
+      <g stroke="url(#ray)" stroke-linecap="round" stroke-width="11">
+        <line x1="0" y1="-48" x2="0" y2="-34"/>
+        <line x1="-48" y1="0" x2="-34" y2="0"/>
+        <line x1="34" y1="0" x2="48" y2="0"/>
+        <line x1="-34" y1="-34" x2="-24" y2="-24"/>
+        <line x1="24" y1="-24" x2="34" y2="-34"/>
+      </g>
+      <circle r="28" fill="url(#sun)" stroke="#ED9B00" stroke-width="5"/>
+    </g>
+    <g transform="translate(38 88)">
+      <path d="M138 92c21 0 38-14 38-33 0-17-13-31-29-34-4-25-27-44-56-44-24 0-46 14-55 35C17 18 4 32 4 51c0 23 18 41 42 41h92Z"
+        fill="url(#cloud)" stroke="#4C91C0" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M38 110c7 12 6 24-3 38-11-11-12-23-3-38 2-2 4-2 6 0Zm48 12c7 12 6 24-3 38-11-11-12-23-3-38 2-2 4-2 6 0Zm48 8c7 12 6 24-3 38-11-11-12-23-3-38 2-2 4-2 6 0Z"
+        fill="url(#rain)"/>
+    </g>
+  </g>
+</svg>

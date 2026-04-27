@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" aria-label="Poucas Nuvens">
+  <defs>
+    <radialGradient id="sunCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF8B0"/>
+      <stop offset="60%" stop-color="#FFD757"/>
+      <stop offset="100%" stop-color="#F3A100"/>
+    </radialGradient>
+    <linearGradient id="ray" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE484"/>
+      <stop offset="100%" stop-color="#F1A400"/>
+    </linearGradient>
+    <linearGradient id="cloud" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#DDF6FF"/>
+      <stop offset="55%" stop-color="#9DD7F9"/>
+      <stop offset="100%" stop-color="#66AEE1"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <g transform="translate(86 88)">
+      <g stroke="url(#ray)" stroke-linecap="round" stroke-width="12" opacity=".95">
+        <line x1="0" y1="-68" x2="0" y2="-48"/>
+        <line x1="0" y1="48" x2="0" y2="64"/>
+        <line x1="-68" y1="0" x2="-48" y2="0"/>
+        <line x1="48" y1="0" x2="64" y2="0"/>
+        <line x1="-48" y1="-48" x2="-34" y2="-34"/>
+        <line x1="34" y1="34" x2="48" y2="48"/>
+        <line x1="-48" y1="48" x2="-34" y2="34"/>
+        <line x1="34" y1="-34" x2="48" y2="-48"/>
+      </g>
+      <circle r="38" fill="url(#sunCore)" stroke="#ED9B00" stroke-width="6"/>
+    </g>
+    <g transform="translate(64 112)">
+      <path d="M118 84c18 0 32-13 32-30 0-15-11-27-25-30-4-22-24-38-49-38-21 0-39 12-47 30C14 18 2 31 2 48c0 20 16 36 37 36h79Z"
+        fill="url(#cloud)" stroke="#5E9ECF" stroke-width="8" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

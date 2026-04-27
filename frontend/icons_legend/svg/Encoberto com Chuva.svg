@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" aria-label="Encoberto com Chuva">
+  <defs>
+    <linearGradient id="backCloud" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0F1FC"/>
+      <stop offset="100%" stop-color="#7AA6CC"/>
+    </linearGradient>
+    <linearGradient id="frontCloud" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D2E7F8"/>
+      <stop offset="55%" stop-color="#6A96BE"/>
+      <stop offset="100%" stop-color="#446585"/>
+    </linearGradient>
+    <linearGradient id="rain" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9FE8FF"/>
+      <stop offset="100%" stop-color="#3187CC"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <g transform="translate(24 78)">
+      <path d="M122 76c18 0 32-12 32-28 0-14-10-25-24-28-4-20-22-35-44-35-20 0-37 11-45 28C25 15 12 27 12 43c0 19 15 33 35 33h75Z"
+        fill="url(#backCloud)" stroke="#6F97BB" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(50 98)">
+      <path d="M138 94c21 0 38-14 38-33 0-17-13-31-29-34-4-25-27-44-56-44-24 0-45 13-55 34C17 19 4 33 4 52c0 23 18 42 42 42h92Z"
+        fill="url(#frontCloud)" stroke="#446383" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M30 112c8 12 7 24-3 38-11-11-12-23-3-38 2-2 4-2 6 0Zm54 8c8 12 7 24-3 38-11-11-12-23-3-38 2-2 4-2 6 0Zm54-2c8 12 7 24-3 38-11-11-12-23-3-38 2-2 4-2 6 0Z"
+        fill="url(#rain)"/>
+    </g>
+  </g>
+</svg>

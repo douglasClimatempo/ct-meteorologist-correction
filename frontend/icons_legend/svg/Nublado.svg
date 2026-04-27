@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" aria-label="Nublado">
+  <defs>
+    <radialGradient id="sun" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFF7AA"/>
+      <stop offset="60%" stop-color="#FFD54C"/>
+      <stop offset="100%" stop-color="#F3A000"/>
+    </radialGradient>
+    <linearGradient id="ray" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFE37E"/>
+      <stop offset="100%" stop-color="#F5AB00"/>
+    </linearGradient>
+    <linearGradient id="backCloud" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E5F8FF"/>
+      <stop offset="100%" stop-color="#8EC8F0"/>
+    </linearGradient>
+    <linearGradient id="frontCloud" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#D5F1FF"/>
+      <stop offset="100%" stop-color="#5AA2D5"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" fill-rule="evenodd">
+    <g transform="translate(164 82)">
+      <g stroke="url(#ray)" stroke-linecap="round" stroke-width="11">
+        <line x1="0" y1="-50" x2="0" y2="-35"/>
+        <line x1="-50" y1="0" x2="-35" y2="0"/>
+        <line x1="35" y1="0" x2="50" y2="0"/>
+        <line x1="-35" y1="-35" x2="-24" y2="-24"/>
+        <line x1="24" y1="-24" x2="35" y2="-35"/>
+      </g>
+      <circle r="30" fill="url(#sun)" stroke="#ED9B00" stroke-width="5"/>
+    </g>
+    <g transform="translate(38 94)">
+      <path d="M102 76c15 0 28-11 28-25 0-13-10-23-22-25-4-18-20-31-40-31-18 0-33 10-39 25C15 21 4 32 4 46c0 17 14 30 31 30h67Z"
+        fill="url(#backCloud)" stroke="#7BB7DF" stroke-width="7" stroke-linejoin="round"/>
+    </g>
+    <g transform="translate(56 114)">
+      <path d="M122 86c19 0 34-13 34-31 0-16-11-28-27-31-4-23-25-40-51-40-22 0-42 12-50 31C12 18 0 32 0 50c0 20 17 36 39 36h83Z"
+        fill="url(#frontCloud)" stroke="#4F91C0" stroke-width="8" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
